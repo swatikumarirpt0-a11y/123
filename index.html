@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VPS School — Welcome</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#0ea5a4;--dark:#0f172a;--muted:#94a3b8}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial; margin:0; color:#0f172a; -webkit-font-smoothing:antialiased}
+    header{background:linear-gradient(90deg,#06b6d4 0%, #7c3aed 100%); color:#fff; padding:48px 20px}
+    .container{max-width:1100px; margin:0 auto}
+    .nav{display:flex;align-items:center;justify-content:space-between}
+    .logo{display:flex;align-items:center;gap:12px;font-weight:700}
+    .logo .mark{width:52px;height:52px;background:rgba(255,255,255,0.15);display:flex;align-items:center;justify-content:center;border-radius:10px}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;margin-left:20px;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:32px}
+    .hero h1{font-size:34px;margin:0 0 12px}
+    .hero p{margin:0 0 20px;color:rgba(255,255,255,0.95);line-height:1.5}
+    .btn{background:var(--dark);color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:700;display:inline-block}
+    .card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 8px 30px rgba(15,23,42,0.08)}
+
+    /* Sections */
+    section{padding:48px 20px}
+    .about{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center}
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+    .feature{background:linear-gradient(180deg,#fff,#fbfbff);padding:18px;border-radius:10px;box-shadow:0 6px 20px rgba(12,18,39,0.04)}
+    .classes-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px}
+    .class-item{background:linear-gradient(90deg,#f8fafc,#ffffff);border-radius:10px;padding:16px;text-align:center;font-weight:700;box-shadow:0 6px 18px rgba(2,6,23,0.04)}
+
+    /* Admission & contact */
+    .two-col{display:grid;grid-template-columns:1fr 380px;gap:24px;align-items:start}
+    form label{display:block;font-size:14px;margin-bottom:6px;color:var(--dark)}
+    form input,form textarea,form select{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef6;margin-bottom:12px}
+    footer{background:#0b1220;color:#cbd5e1;padding:28px 20px}
+    .muted{color:var(--muted)}
+
+    /* Responsive */
+    @media(max-width:880px){
+      .hero{grid-template-columns:1fr}
+      .about{grid-template-columns:1fr}
+      .two-col{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <div class="mark" aria-hidden>
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2L3 7v7c0 5 4 9 9 9s9-4 9-9V7l-9-5z" fill="white" opacity="0.95"/></svg>
+        </div>
+        <div>
+          <div style="font-size:16px">VPS School</div>
+          <div style="font-size:12px;opacity:0.9">1st — 10th Classes • Quality Education</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#classes">Classes</a>
+        <a href="#admission">Admission</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+
+    <div class="container hero">
+      <div>
+        <h1>VPS School mein aapka swagat hai</h1>
+        <p>VPS School — 1st se 10th tak ke liye ek friendly aur modern learning environment. Hum holistic development, strong academics, aur extracurricular activities par focus karte hain.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn" href="#admission">Admission Karein</a>
+          <a class="btn" style="background:transparent;border:2px solid rgba(255,255,255,0.18);">School Tour</a>
+        </div>
+
+        <div style="margin-top:20px;display:flex;gap:14px">
+          <div class="card" style="display:flex;align-items:center;gap:12px">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 2a7 7 0 0 0-7 7v3.5C5 17 8 19 12 19s7-2 7-6.5V9a7 7 0 0 0-7-7z" fill="#06b6d4"/></svg>
+            <div>
+              <div style="font-weight:700">Experienced Teachers</div>
+              <div style="font-size:13px;color:#334155">Dedicated staff for classes 1–10</div>
+            </div>
+          </div>
+
+          <div class="card" style="display:flex;align-items:center;gap:12px">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M4 6h16v10H4z" fill="#7c3aed"/></svg>
+            <div>
+              <div style="font-weight:700">Safe Campus</div>
+              <div style="font-size:13px;color:#334155">Secure and nurturing environment</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-top:0">Quick Info</h3>
+        <p class="muted" style="margin:0 0 12px">VPS School — 1 to 10 classes</p>
+        <ul style="padding-left:18px;margin:0 0 12px;color:#0f172a">
+          <li>Small class sizes</li>
+          <li>Experienced faculty</li>
+          <li>Extra curricular activities</li>
+        </ul>
+        <div style="display:flex;gap:10px">
+          <a class="btn" href="#contact">Contact</a>
+          <a class="btn" style="background:transparent;border:2px solid #e6eef6;color:var(--dark)">Call: +91-XXXXXXXXXX</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about">
+      <div class="about">
+        <div>
+          <h2>School ke baare mein</h2>
+          <p class="muted">VPS School ek community-centered institution hai jo foundational skills se lekar higher classes tak quality education provide karta hai. Hum academics ke saath-saath values, sports aur creativity ko bhi importance dete hain.</p>
+
+          <div class="features">
+            <div class="feature">
+              <strong>Personalized Learning</strong>
+              <p class="muted">Har student ko one-on-one support</p>
+            </div>
+            <div class="feature">
+              <strong>Smart Classrooms</strong>
+              <p class="muted">Interactive teaching tools</p>
+            </div>
+            <div class="feature">
+              <strong>Sports & Arts</strong>
+              <p class="muted">Holistic development programs</p>
+            </div>
+            <div class="feature">
+              <strong>Parent Engagement</strong>
+              <p class="muted">Regular updates and meetings</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="card">
+            <h3 style="margin-top:0">Address</h3>
+            <p style="margin:6px 0 12px">VPS School<br>Township, Begusarai (placeholder)</p>
+            <p class="muted">(Address ko update karna ho toh bataiye.)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="classes">
+      <h2>Classes (1 — 10)</h2>
+      <p class="muted">Har class ke liye structured syllabus aur regular assessments.</p>
+      <div class="classes-grid" style="margin-top:12px">
+        <div class="class-item">Class 1</div>
+        <div class="class-item">Class 2</div>
+        <div class="class-item">Class 3</div>
+        <div class="class-item">Class 4</div>
+        <div class="class-item">Class 5</div>
+        <div class="class-item">Class 6</div>
+        <div class="class-item">Class 7</div>
+        <div class="class-item">Class 8</div>
+        <div class="class-item">Class 9</div>
+        <div class="class-item">Class 10</div>
+      </div>
+    </section>
+
+    <section id="admission">
+      <h2>Admission Process</h2>
+      <div class="two-col">
+        <div>
+          <ol>
+            <li>Visit the school or call for details.</li>
+            <li>Fill the admission form & submit documents.</li>
+            <li>Pay the admission fee to confirm seat.</li>
+          </ol>
+          <p class="muted">Documents required: Birth certificate, previous school records (if any), 2 passport photos.</p>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-top:0">Apply Now</h3>
+          <form action="#" onsubmit="alert('Form submitted (demo)');return false;">
+            <label for="name">Student Name</label>
+            <input id="name" placeholder="Student ka naam" required>
+            <label for="class">Applying For Class</label>
+            <select id="class">
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+              <option>6</option>
+              <option>7</option>
+              <option>8</option>
+              <option>9</option>
+              <option>10</option>
+            </select>
+            <label for="phone">Parent Phone</label>
+            <input id="phone" placeholder="+91-" required>
+            <label for="msg">Message (optional)</label>
+            <textarea id="msg" rows="3" placeholder="Kuch aur batayein..."></textarea>
+            <button class="btn" type="submit">Submit</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="two-col">
+        <div>
+          <p class="muted">Kisi bhi sawal ke liye humein contact karein:</p>
+          <p><strong>Phone:</strong> +91-XXXXXXXXXX<br><strong>Email:</strong> info@vpsschool.example</p>
+
+          <div class="card" style="margin-top:12px">
+            <h4 style="margin:0 0 8px">Location (map placeholder)</h4>
+            <div style="height:180px;background:#f1f5f9;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#64748b">Map iframe ya image yahan add karein</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="card">
+            <h3 style="margin-top:0">Visit Us</h3>
+            <p style="margin:6px 0">VPS School<br>Township, Begusarai</p>
+            <p class="muted">Office Hours: Mon — Fri, 9:00 AM — 4:00 PM</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap">
+      <div>
+        <strong>VPS School</strong>
+        <div class="muted">1 — 10 Classes • Quality Education</div>
+      </div>
+      <div class="muted">© " + new Date().getFullYear() + " VPS School. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Small script to set the year in footer (in case file is opened locally)
+    try{
+      const footer = document.querySelector('footer .container div:last-child');
+      if(footer) footer.innerHTML = '© ' + new Date().getFullYear() + ' VPS School. All rights reserved.';
+    }catch(e){}
+  </script>
+</body>
+</html>
